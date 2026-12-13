@@ -1,0 +1,171 @@
+/* ------------------------------------------------------------------
+   ZaiqaGo design tokens
+   One source of truth for colour, type, spacing, radii and motion.
+------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  /* Palette */
+  --bg: #fdfaf4;
+  --bg-tint: #f8f0e3;
+  --surface: #fffdfa;
+  --surface-strong: #ffffff;
+  --surface-muted: #faf4ea;
+  --ink: #332014;
+  --ink-2: #6c5544;
+  --ink-3: #7c6755;
+  --primary: #4b2e1e;
+  --primary-strong: #3a2315;
+  --on-primary: #fff7ea;
+  --accent: #b97a3c;
+  --accent-strong: #955a26;
+  --accent-soft: #ecd0a8;
+  --gold: #e0a93b;
+  --gold-soft: #f8e5b8;
+  --line: #ecdfcc;
+  --line-strong: #dcc9ad;
+  --soft: #f5ecdf;
+  --success: #2f7d4f;
+  --success-soft: #e4f3e9;
+  --danger: #b3402f;
+  --danger-soft: #fbe9e5;
+  --header-bg: rgba(253, 250, 244, 0.86);
+  --focus: #8a4f1f;
+  --overlay: rgba(51, 32, 20, 0.55);
+
+  /* Type */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.45rem, 2vw, 1.8rem);
+  --text-3xl: clamp(1.85rem, 3.1vw, 2.45rem);
+  --text-4xl: clamp(2.35rem, 4.5vw, 3.3rem);
+  --text-hero: clamp(2.7rem, 5.7vw, 4.45rem);
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-body: 1.62;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  --container: 1180px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --section-y: clamp(2.75rem, 5.5vw, 4.5rem);
+  --header-h: 76px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(51, 32, 20, 0.05), 0 4px 12px -8px rgba(51, 32, 20, 0.12);
+  --shadow-sm: 0 1px 2px rgba(51, 32, 20, 0.04), 0 8px 18px -12px rgba(51, 32, 20, 0.16);
+  --shadow-md: 0 2px 6px rgba(51, 32, 20, 0.05), 0 18px 34px -18px rgba(51, 32, 20, 0.22);
+  --shadow-lg: 0 4px 12px rgba(51, 32, 20, 0.06), 0 32px 64px -28px rgba(51, 32, 20, 0.3);
+  --shadow-gold: 0 8px 18px -10px rgba(224, 169, 59, 0.45);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 240ms;
+  --dur-slow: 480ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #1b120d;
+    --bg-tint: #241811;
+    --surface: #2b1e16;
+    --surface-strong: #33241a;
+    --surface-muted: #36271c;
+    --ink: #f7ede0;
+    --ink-2: #cbb8a2;
+    --ink-3: #a68f78;
+    --primary: #6a4329;
+    --primary-strong: #7b4e31;
+    --on-primary: #fff7ea;
+    --accent: #e0ac72;
+    --accent-strong: #f0bd85;
+    --accent-soft: #5a3c26;
+    --gold: #e7b654;
+    --gold-soft: #4a371c;
+    --line: #443023;
+    --line-strong: #5d4432;
+    --soft: #38271c;
+    --success: #7fd49b;
+    --success-soft: #1f3b2a;
+    --danger: #ff9a86;
+    --danger-soft: #45241f;
+    --header-bg: rgba(27, 18, 13, 0.84);
+    --focus: #f0bd85;
+    --overlay: rgba(0, 0, 0, 0.6);
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28), 0 4px 12px -8px rgba(0, 0, 0, 0.4);
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25), 0 10px 22px -14px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.25), 0 20px 40px -20px rgba(0, 0, 0, 0.55);
+    --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.3), 0 36px 70px -30px rgba(0, 0, 0, 0.6);
+    --shadow-gold: 0 10px 22px -12px rgba(224, 169, 59, 0.35);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1b120d;
+  --bg-tint: #241811;
+  --surface: #2b1e16;
+  --surface-strong: #33241a;
+  --surface-muted: #36271c;
+  --ink: #f7ede0;
+  --ink-2: #cbb8a2;
+  --ink-3: #a68f78;
+  --primary: #6a4329;
+  --primary-strong: #7b4e31;
+  --on-primary: #fff7ea;
+  --accent: #e0ac72;
+  --accent-strong: #f0bd85;
+  --accent-soft: #5a3c26;
+  --gold: #e7b654;
+  --gold-soft: #4a371c;
+  --line: #443023;
+  --line-strong: #5d4432;
+  --soft: #38271c;
+  --success: #7fd49b;
+  --success-soft: #1f3b2a;
+  --danger: #ff9a86;
+  --danger-soft: #45241f;
+  --header-bg: rgba(27, 18, 13, 0.84);
+  --focus: #f0bd85;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28), 0 4px 12px -8px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25), 0 10px 22px -14px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.25), 0 20px 40px -20px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.3), 0 36px 70px -30px rgba(0, 0, 0, 0.6);
+  --shadow-gold: 0 10px 22px -12px rgba(224, 169, 59, 0.35);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
